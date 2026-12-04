@@ -44,7 +44,7 @@ Characteristics: #can-be-target
 CIM-11 / Chapitre 04 Maladies du système immunitaire / Bloc Affections allergiques ou d'hypersen-sibilité"
     * ^binding.strength = #required
     * ^binding.description = "CIM-11"
-  * severity 0..1 CodeableConcept "Sévérité de la manifestion"
+  * severity 0..1 CodeableConcept "Sévérité de la manifestation"
     * ^binding.strength = #preferred
     * ^binding.description = "SNOMED_CT (preferred)"
     * ^binding.valueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-severite-observation-cisis"

@@ -6,7 +6,7 @@ Characteristics: #can-be-target
 
 * identifyingCode[x] 0..* CodeableConcept "Code du produit de santé. Non présent pour les préparations magistrales."
   * identifyingCodeCodeableConcept 0..1 CodeableConcept "Codes du médicament dans une termino spécifique" 
-  * identifyingCodeIdentifier 0..* Identifier "identifiant du medication"
+  * identifyingCodeIdentifier 0..* Identifier "Identifiant du médicament"
 * classification 0..* CodeableConcept "Classification ATC"
 * productName 0..1 string "Nom du produit (contenant aussi le dosage et la forme galénique). Si le médicament est codé, le nom du produit peut ne pas être renseigné."
 * marketingAuthorisationHolder 0..1 Base "Titulaire de l'autorisation de mise sur le marché du médicament. 

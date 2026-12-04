@@ -1,7 +1,7 @@
 Logical: FRLMAdverseDrugReaction
 Id: FRLMAdverseDrugReaction
 Parent: FRLMEntry
-Title: "Modèle logique métier - FR LM Adverse Drug Reaction"
+Title: "Logical model - FR LM Adverse Drug Reaction"
 Description: """Effet indésirable médicamenteux"""
 Characteristics: #can-be-target
 

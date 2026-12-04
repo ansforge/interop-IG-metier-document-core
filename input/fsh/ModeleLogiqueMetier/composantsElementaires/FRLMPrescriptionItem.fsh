@@ -20,8 +20,8 @@ Par exemple, motif pour lequelle la ligne de prescription a été invalidée ou 
 * intendedUseType 0..1 CodeableConcept "Objet de la prescription - prophylaxie, traitement, anesthésie, etc"
 * periodOfUse 0..1 Period "Durée du traitement"
 * dosageInstructions 1..1 FRLMDosageInstructions "Posologie"
-* quantityPrescribed 0..1 Quantity "Quantite de produit"
-* validityPeriod 0..1 Period "Periode de validité de la ligne de prescription"
+* quantityPrescribed 0..1 Quantity "Quantité de produit"
+* validityPeriod 0..1 Period "Période de validité de la ligne de prescription"
 * substitution 0..1 Base "Autorisation de substitution"
   * allowed[x] 0..1 CodeableConcept or boolean "Type de substitution"
     * ^binding.strength = #required
@@ -39,5 +39,5 @@ Par exemple, motif pour lequelle la ligne de prescription a été invalidée ou 
 * note 0..1 string "Instructions au dispensateur"
 * enRapportAvecALD 1..1 boolean "En rapport avec ALD"
 * enRapportAvecAccidentTravail 1..1 boolean "En rapport avec accident travail"
-* enRapportAvecPrevention 1..1 boolean "En rapport avec la prevention"
+* enRapportAvecPrevention 1..1 boolean "En rapport avec la prévention"
 * nonRemboursable 1..1 boolean "Non remboursable"

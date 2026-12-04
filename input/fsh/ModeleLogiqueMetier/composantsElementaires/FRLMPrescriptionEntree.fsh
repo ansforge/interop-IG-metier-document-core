@@ -5,10 +5,10 @@ Parent: FRLMEntry
 Description: """Prescription """
 Characteristics: #can-be-target
 
-* identifiantPrescription 1..1 Identifier "Identifiant de la prescription"
+* prescriptionIdentifier 1..1 Identifier "Identifiant de la prescription"
 //sequence
-* nombreRenouvellements 0..1 Range "Nombre de renouvellements possibles"
+* numberOfRenewals 0..1 Range "Nombre de renouvellements possibles"
 //doseAndRate
-* quantitePrescription 0..1 Quantity "Quantité" 
+* quantityPrescribed 0..1 Quantity "Quantité" 
 //additionalInstruction : CodeableConcept	
-* instructionsAuDispensateur 0..1 string "Instructions au dispensateur"
+* dispenserInstructions 0..1 string "Instructions au dispensateur"

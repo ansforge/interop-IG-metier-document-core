@@ -7,4 +7,4 @@ Characteristics: #can-be-target
 
 * connectionType 1..1 CodeableConcept "IHE Invoke Image Display"
 * payloadType 1..1 CodeableConcept "Type de media"
-* address 1..1 uri "WADO reference"
+* address 1..1 uri "Référence WADO"

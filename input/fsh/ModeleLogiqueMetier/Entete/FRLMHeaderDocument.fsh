@@ -3,7 +3,7 @@ Id: FRLMHeaderDocument
 Title: "Logical model - FR LM Header Document"				
 Description: "Eléments de l'entête d'un document contenant les informations générales et nécessaires à la gestion du document (identification et type du document, patient/usager, auteur, évènement documenté, etc...)."										
 
-* identifier 1..* Identifier "Identifiant unique du document et/ou du lot de version du meme document."
+* identifier 1..* Identifier "Identifiant unique du document et/ou du lot de version du même document."
 * documentType 1..1 CodeableConcept "Type de document."	
 * documentTitle 1..1 string "Titre du document."			
 * date 1..1 dateTime "Date de création du document."				

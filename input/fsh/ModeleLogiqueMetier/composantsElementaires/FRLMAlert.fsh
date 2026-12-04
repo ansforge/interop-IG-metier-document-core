@@ -9,7 +9,7 @@ Characteristics: #can-be-target
   * ^short = "Statut de l'alerte"
 * code 0..1 CodeableConcept "Code de l'alerte"
 * description 0..1 string "Description narrative de l'alerte"
-* priority 0..1 CodeableConcept "Priorite"
+* priority 0..1 CodeableConcept "Priorité"
   * ^binding.strength = #preferred
   * ^binding.description = "(preferred): hl7:Flag-priority-code"
 * period 0..1 Period "Période de validité de l'alerte. Durée entre l'activation et la désactivation de l'alerte. Si l'alerte est active, la fin de cette période ne doit pas être spécifiée."

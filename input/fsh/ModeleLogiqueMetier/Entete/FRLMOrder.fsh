@@ -1,7 +1,7 @@
 Logical: FRLMOrder	
 Id: FRLMOrder	
 Title: "Logical model - FR LM Order"	
-Description: "Association to an order that is the origin of the act resulting in the document." 	
+Description: "Association à la demande à l'origine de l'acte ayant produit le document." 	
 Characteristics: #can-be-target	
 
 * orderId 1..1 Identifier "Identifiant de la demande."		 				 			 		
