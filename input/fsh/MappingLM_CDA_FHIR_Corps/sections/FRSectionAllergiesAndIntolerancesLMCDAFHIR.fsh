@@ -29,7 +29,7 @@ Description: "Mapping des éléments du modèle métier FRLMAllergiesEtHypersens
 * group[=].element[=].target.code = #Section.text
 * group[=].element[=].target.equivalence = #equivalent
 // Entrée : Allergie ou intolérance
-* group[=].element[+].code = #FRLMAllergiesAndIntolerances.entry.allergieIntolerance
+* group[=].element[+].code = #FRLMAllergiesAndIntolerances.entry.allergyIntolerance
 * group[=].element[=].target.code = #Section.entry
 * group[=].element[=].target.display = "FRCDAListeDesAllergiesEtHypersensibilites"
 * group[=].element[=].target.equivalence = #equivalent
@@ -56,7 +56,7 @@ Description: "Mapping des éléments du modèle métier FRLMAllergiesEtHypersens
 * group[=].element[=].target.code = #Composition.section.text
 * group[=].element[=].target.equivalence = #equivalent
 // Entrée : Allergie ou intolérance
-* group[=].element[+].code = #FRLMAllergiesAndIntolerances.entry.allergieIntolerance
+* group[=].element[+].code = #FRLMAllergiesAndIntolerances.entry.allergyIntolerance
 * group[=].element[=].target.code = #Composition.section.entry
 * group[=].element[=].target.display = "FRAllergyIntoleranceDocument"
 * group[=].element[=].target.equivalence = #equivalent

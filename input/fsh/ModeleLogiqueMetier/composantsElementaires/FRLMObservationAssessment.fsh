@@ -2,7 +2,7 @@ Logical: FRLMObservationAssessment
 Id: FRLMObservationAssessment
 Parent: FRLMEntry
 Title: "Logical model - FR LM Assessment"
-Description: """Evaluation"""
+Description: """Évaluation"""
 Characteristics: #can-be-target
 
 * header.status 1..1

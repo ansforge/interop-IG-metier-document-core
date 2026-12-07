@@ -9,4 +9,4 @@ Characteristics: #can-be-target
 * titleSection ^short = "Allergies et hypersensibilités"
 * subSection 0..0
 * entry 1..*
-  * allergieIntolerance 1..* FRLMAllergyIntolerance "Entrée Allergie ou Hypersensibilité"
+  * allergyIntolerance 1..* FRLMAllergyIntolerance "Entrée Allergie ou Hypersensibilité"

@@ -14,8 +14,8 @@ Characteristics: #can-be-target
   * ^binding.valueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-completude-dispensation-cisis"
 * receiver[x]	0..1 FRLMPatient or FRLMHealthProfessional or FRLMRelatedPerson			"Identification de la personne ayant reçu le médicament délivré, notamment lorsqu'il ne s'agit pas du patient. Si non présent, le patient est considéré comme le destinataire."			
 * relatedRequest 0..* identifier "Référence de la prescription"
-* medicament 1..1 FRLMMedication "Médicament délivré"
-* dispensedQuantity 1..1 Quantity "Quantite de produit. 
+* medication 1..1 FRLMMedication "Médicament délivré"
+* dispensedQuantity 1..1 Quantity "Quantité de produit. 
 Nombre d'emballages distribués si leur format est connu, ou nombre d'articles/unités plus petits, selon le médicament distribué. Une unité est attendue."
 * timeOfDispensation	0..1 dateTime	"Date et heure de dispense du médicament. Si non présent, la date de dispensation est celle du header."
 * substitution 0..1 Base "Autorisation de substitution"

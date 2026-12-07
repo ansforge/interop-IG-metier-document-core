@@ -33,7 +33,7 @@ Description: "Mapping des éléments du modèle métier FRLMReasonForReferral ve
 * group[=].element[=].target[=].display = "FRCDASimpleObservation"
 * group[=].element[=].target[=].equivalence = #equivalent
 // Entrée Problème
-* group[=].element[+].code = #FRLMReasonForReferral.entry.problemes
+* group[=].element[+].code = #FRLMReasonForReferral.entry.problem
 * group[=].element[=].target[+].code = #Section.entry.observation
 * group[=].element[=].target[=].display = "FRCDAProbleme"
 * group[=].element[=].target[=].equivalence = #equivalent
@@ -64,7 +64,7 @@ Description: "Mapping des éléments du modèle métier FRLMReasonForReferral ve
 * group[=].element[=].target[=].display = "Observation"
 * group[=].element[=].target[=].equivalence = #equivalent
 // Entrée Problème
-* group[=].element[+].code = #FRLMReasonForReferral.entry.problemes
+* group[=].element[+].code = #FRLMReasonForReferral.entry.problem
 * group[=].element[=].target[+].code = #Composition.section.entry
 * group[=].element[=].target[=].display = "FRConditionDocument"
 * group[=].element[=].target[=].equivalence = #equivalent

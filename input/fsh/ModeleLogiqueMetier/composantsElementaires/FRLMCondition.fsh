@@ -17,7 +17,7 @@ Characteristics: #can-be-target
 * period 1..1 period "Période"
   * onsetDate 0..1 dateTime "Date de début"
   * endDate 0..1 dateTime "Date de fin"
-* severity 0..1 CodeableConcept "Sévérité de la manifestion"
+* severity 0..1 CodeableConcept "Sévérité de la manifestation"
   * ^binding.strength = #required
   * ^binding.description = "SNOMED_CT => Valeur issue du jdv-severite-observation-cisis (1.2.250.1.213.1.1.5.675)"
   * ^binding.valueSet = "https://smt.esante.gouv.fr/fhir/ValueSet/jdv-severite-observation-cisis"

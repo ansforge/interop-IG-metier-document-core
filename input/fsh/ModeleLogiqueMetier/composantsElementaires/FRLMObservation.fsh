@@ -35,7 +35,7 @@ Characteristics: #can-be-target
   * appliesTo 0..* CodeableConcept "Population concernée pour cet intervalle"
     * ^binding.strength = #preferred
     * ^binding.description = "(preferred): SNOMED CT, HL7 v3-Race"
-  * age 0..1 Range "Tranche d'âge pour cet intervalle. (preferred): UCUM for units"
+  * age 0..1 Range "Tranche d'âge pour cet intervalle. (preferred): UCUM pour les unités"
   * text 0..1 string "Texte libre"
 * interpretation 0..* CodeableConcept "Interprétation"
   * ^binding.strength = #required

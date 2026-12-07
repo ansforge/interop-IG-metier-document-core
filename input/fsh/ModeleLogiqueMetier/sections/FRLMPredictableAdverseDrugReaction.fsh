@@ -2,7 +2,7 @@ Logical: FRLMPredictableAdverseDrugReaction
 Id: FRLMPredictableAdverseDrugReaction
 Parent: FRLMSection 
 Title: "Logical model - FR LM Predictable Adverse Drug Reaction"
-Description: """Section Effets indesirables"""
+Description: """Section Effets indésirables"""
 Characteristics: #can-be-target
 
 * subSection 0..0

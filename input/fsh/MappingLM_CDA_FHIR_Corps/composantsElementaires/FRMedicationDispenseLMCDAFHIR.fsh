@@ -39,7 +39,7 @@ Description: "Mapping des éléments du modèle métier FRLMMedicationDispense v
 * group[=].element[=].target.display = "FRCDAReferenceItemPrescription"
 * group[=].element[=].target.equivalence = #equivalent
 // Médicament délivré
-* group[=].element[+].code = #FRLMMedicationDispense.medicament
+* group[=].element[+].code = #FRLMMedicationDispense.medication
 * group[=].element[=].target.code = #Supply.product
 * group[=].element[=].target.equivalence = #equivalent
 // Quantité de produit
@@ -101,7 +101,7 @@ Description: "Mapping des éléments du modèle métier FRLMMedicationDispense v
 * group[=].element[=].target.code = #MedicationDispense.authorizingPrescription
 * group[=].element[=].target.equivalence = #equivalent
 // Médicament délivré
-* group[=].element[+].code = #FRLMMedicationDispense.medicament
+* group[=].element[+].code = #FRLMMedicationDispense.medication
 * group[=].element[=].target.code = #MedicationDispense.medication[x]
 * group[=].element[=].target.equivalence = #equivalent
 // Quantité de produit

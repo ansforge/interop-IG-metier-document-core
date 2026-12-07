@@ -2,7 +2,7 @@ Logical: FRLMProblems
 Id: FRLMProblems
 Parent: FRLMSection
 Title: "Logical model - FR LM Problems"
-Description: """Section Problems"""
+Description: """Section Problèmes"""
 Characteristics: #can-be-target
 
 * titleSection 1..1 
